@@ -12,6 +12,7 @@ This repo was inspired by [jbranchaud/til](https://github.com/jbranchaud/til)
 ### Categories
 
 * [Git](#git)
+* [macOS](#macos)
 * [MQTT](#mqtt)
 * [Pi-hole](#Pi-Hole)
 * [Postgres](#Postgres)
@@ -31,6 +32,10 @@ This repo was inspired by [jbranchaud/til](https://github.com/jbranchaud/til)
 - [Command Line Reset The Main Branch](archive/git/cli_reset_main.md)
 - [Update A Forked Repo](archive/git/update_forked_repo.md)
 - [Update An Expired Access Token](archive/git/update_access_token.md)
+
+### macOS
+
+- [Updating The Terminal Prompt](archive/macos/update_terminal_prompt.md)
 
 ### MQTT
 
